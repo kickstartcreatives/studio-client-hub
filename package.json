@@ -15,8 +15,8 @@
     "deploy:demo": "npm run build:demo && wrangler deploy --config wrangler.demo.jsonc"
   },
   "devDependencies": {
-    "miniflare": "5.20261023.3-beta",
-    "wrangler": "4.156.2"
+    "miniflare": "5.20261208.1",
+    "wrangler": "4.173.1"
   },
   "description": "Self-hosted client CRM and portal for independent web designers.",
   "license": "MIT",
