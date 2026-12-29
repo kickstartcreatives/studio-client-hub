@@ -54,7 +54,7 @@ There is no framework, build-time CSS system, or client-side JavaScript dependen
 ## Quick start
 
 Use Node.js 24 LTS (recommended) or 22, plus npm. The minimum supported version is
-Node.js 22, matching [Wrangler's requirements](https://developers.cloudflare.com/workers/wrangler/install-and-update/).
+Node.js 22.19, matching [Wrangler's requirements](https://developers.cloudflare.com/workers/wrangler/install-and-update/).
 If you use nvm, run `nvm use` in this directory.
 
 ```bash
