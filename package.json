@@ -21,7 +21,7 @@
   "description": "Self-hosted client CRM and portal for independent web designers.",
   "license": "MIT",
   "engines": {
-    "node": ">=22"
+    "node": ">=22.19.0"
   },
   "repository": {
     "type": "git",
